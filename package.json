@@ -1,0 +1,22 @@
+{
+  "name": "bourses-etudiantes-blockchain",
+  "version": "1.0.0",
+  "description": "BourseChain : distribution transparente de bourses étudiantes sur Ethereum (Ministère, Université, Étudiants)",
+  "scripts": {
+    "test": "hardhat test",
+    "compile": "hardhat compile",
+    "chain": "hardhat node",
+    "deploy:local": "hardhat run scripts/deploy.js --network localhost",
+    "frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-chai-matchers": "^2.0.0",
+    "@nomicfoundation/hardhat-ethers": "^3.0.0",
+    "@nomicfoundation/hardhat-network-helpers": "^1.0.0",
+    "chai": "^4.3.7",
+    "ethers": "^6.11.1",
+    "hardhat": "^2.22.18"
+  }
+}
